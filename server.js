@@ -17,7 +17,7 @@ app.use((req, res, next) => {
 
 
 app.use(cors({
-    origin: 'https://soece-frontend.vercel.app/',
+    origin: 'https://soece-frontend.vercel.app',
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     allowedHeaders: ['Content-Type', 'Authorization']
 }));
